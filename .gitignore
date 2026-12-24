@@ -1,0 +1,11 @@
+# Godot's cache, rebuilt when the project is opened
+.godot/
+/android/
+
+# Test pictures, remade by the scripts in tests/
+shots/*
+!shots/.gdignore
+
+# Python and Blender leftovers
+__pycache__/
+*.blend1
