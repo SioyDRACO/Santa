@@ -7,3 +7,4 @@
 *.jpg binary
 *.ico binary
 *.ttf binary
+*.cmd text eol=crlf

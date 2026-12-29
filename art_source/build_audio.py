@@ -137,6 +137,13 @@ def woodblock(f, d=.12):
     return (np.sin(sweep(f * 1.15, f, d)) + .5 * np.sin(sweep(f * 2.6, f * 2.4, d))) * env(int(SR * d), .001, .03, 7)
 
 
+def tok(f, d=.34, warm=1.0):
+    """A solid piece of beech knocking on another: a short pitch that drops a little, a few loose overtones, and the floor."""
+    x = t(d)
+    y = sum(a * np.sin(2 * np.pi * f * r * x * (1 + .05 * np.exp(-x * 90))) * np.exp(-k * x) for r, a, k in ((1, 1, 24), (2.31, .42, 38), (3.87, .2, 60), (.52, .35 * warm, 20)))
+    return y * env(len(x), .0008, .05, .2) + thud(150, d) * .35 * warm
+
+
 def sleigh(d=.12):
     return band(noise(d), 5200, 12000) * env(int(SR * d), .002, .04, 6)
 
@@ -158,6 +165,14 @@ def thud(f=120, d=.25):
 
 def poof(d=.45):
     return band(noise(d), 250, 2200) * env(int(SR * d), .008, .2, 5)
+
+
+def trap():
+    """A big mousetrap: the crack, the clack of the bar on the board, and the spring complaining about it."""
+    x, w = t(.5), 2 * np.pi
+    spring = np.sin(w * (470 * x - 90 * x * x) + 2.4 * np.sin(w * 27 * x)) * np.exp(-x * 8) * (.65 + .35 * np.sin(w * 27 * x))
+    crack = band(noise(.03), 1800, 9500) * env(int(SR * .03), .0003, .01, 5)
+    return mix((0, crack * 1.1), (.003, woodblock(1180, .06) * .7), (.005, woodblock(560, .13) * .9), (0, thud(115, .22) * .75), (.028, woodblock(700, .07) * .35), (.02, spring * .30))
 
 
 def fart(d, up=1.0):
@@ -227,6 +242,7 @@ SFX = {
     "snowhit": lambda: mix((0, band(noise(.14), 900, 5000) * env(int(SR * .14), .001, .05, 6)), (0, thud(160, .12) * .5)),
     "step_snow": lambda: band(noise(.09), 1400, 6500) * env(int(SR * .09), .012, .03, 3), "step": lambda: thud(170, .06) * .8,
     "land": lambda: thud(110, .16), "squeeze": lambda: mix((0, whistle(300, 800, .35, .8) * .5), (.33, boing(300, 700, .15) * .5), (.36, poof(.3))),
+    "mousetrap": trap,
     "snap": lambda: mix((0, band(noise(.03), 1500, 8000) * env(int(SR * .03), .0005, .01, 6))),
     "magic": lambda: hall(mix(*[(i * .045, box(f, .7) * .6) for i, f in enumerate((1047, 1319, 1568, 2093, 2637, 3136, 2637, 3136, 4186))]), .35),
     "present": lambda: hall(mix(*[(i * .075, box(f, .8)) for i, f in enumerate((784, 988, 1175, 1568))], (0, sleigh() * .5)), .25),
@@ -271,6 +287,16 @@ SFX = {
     "mmf": lambda: band(say([(190, .08), (330, .16), (300, .3), (210, .12)], "m", "u", curve=.7), 90, 1500),
     "nooo": lambda: say([(210, .12), (245, .35), (190, .35), (150, .3)], "o", "u", curve=.6),
     "kettle": lambda: mix((0, whistle(1150, 1330, .42, .5) * .6), (0, band(noise(.42), 2500, 9000) * env(int(SR * .42), .03, .15, 1.5) * .35)),
+    # the wooden toys
+    "tok1": lambda: tok(520), "tok2": lambda: tok(660), "tok3": lambda: tok(410),
+    "clatter": lambda: mix(*[(at, tok(f, .2, .5) * a) for at, f, a in ((0, 430, 1), (.085, 610, .8), (.155, 520, .7), (.235, 700, .5), (.29, 480, .45), (.36, 640, .28), (.41, 560, .18))], (0, thud(105, .22) * .7)),
+    "knockout": lambda: mix((0, tok(330, .4)), (0, thud(95, .3) * .8), (.03, woodblock(900, .05) * .5), (.05, whistle(1500, 700, .4, .8) * .18)),
+    "ratchet": lambda: mix(*[(i * .085 - i * i * .0018, tok(760 + i * 26, .06, .1) * (.55 + i * .04)) for i in range(13)]),
+    "note1": lambda: hall(box(523, 1.3), .25), "note2": lambda: hall(box(659, 1.3), .25), "note3": lambda: hall(box(784, 1.3), .25), "note4": lambda: hall(box(1047, 1.3), .25), "note5": lambda: hall(box(1319, 1.3), .25), "note6": lambda: hall(box(1568, 1.3), .25),
+    "waltz": lambda: hall(mix(*[(at * .30, box(f, 1.0) * a) for at, f, a in ((0, 294, .9), (1, 370, .9), (2, 440, .9), (3, 440, 1), (3, 147, .5), (4, 880, .5), (4, 740, .4), (5, 880, .5), (5, 740, .4), (6, 587, .5), (6, 147, .5), (7, 740, .5), (8, 740, .5), (9, 587, .9))]), .28),
+    "powerdown": lambda: mix((0, band(np.sign(np.sin(sweep(240, 34, 1.1, .6))), 60, 1500) * env(int(SR * 1.1), .005, .3, 1.6) * .8), (0, woodblock(1500, .03)), (.02, band(noise(.09), 2500, 9000) * env(int(SR * .09), .001, .03, 4) * .5)),
+    "powerup": lambda: mix((0, band(np.sign(np.sin(sweep(50, 200, .5, .7))), 60, 1400) * env(int(SR * .5), .05, .2, .6) * .5), (0, woodblock(1300, .04))),
+    "flump": lambda: mix((0, band(noise(.5), 90, 1100) * env(int(SR * .5), .02, .2, 3)), (0, thud(80, .3) * .7), (.1, band(noise(.4), 2500, 8000) * env(int(SR * .4), .05, .2, 2) * .15)),
     "ho": lambda: hoho(1, 135), "sulk": lambda: say([(230, .12), (170, .3)], "u", "o", .8, 1.0),
 }
 
