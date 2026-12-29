@@ -15,7 +15,6 @@ config/description="Deliver the presents. Survive the kids' traps."
 run/main_scene="res://scenes/sleepwalkers.tscn"
 config/features=PackedStringArray("4.8", "Forward Plus")
 boot_splash/bg_color=Color(0.028, 0.018, 0.016, 1)
-boot_splash/show_image=true
 boot_splash/image="res://assets/icons/start.png"
 config/icon="res://assets/icons/app.png"
 config/windows_native_icon="res://assets/icons/app.ico"

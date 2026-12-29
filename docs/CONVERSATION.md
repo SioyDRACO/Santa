@@ -1,6 +1,6 @@
 # Our conversation, start to finish
 
-Everything SioyDRACO wrote and everything Claude replied while making *Bad Day to be Santa*, on 24 and 28 December 2026. It is word for word and in order, typos included.
+Everything SioyDRACO wrote and everything Claude replied while making *Bad Day to be Santa*, on 24, 28 and 29 December 2026. It is word for word and in order, typos included.
 
 - **Times** are from the PC the game was made on.
 - **Folded away:** the short notes Claude wrote while working. Click one to open it.
@@ -1375,4 +1375,52 @@ The [README](../README.md) and [decisions](../docs/DECISIONS.md) are up to date.
 > Push to GitHub  
 > I save it to your public repository and check that it arrived
 
-The record stops here, on 28 December, just before version 5 was saved to GitHub.
+<details><summary>2 short notes while working</summary>
+
+- 20:03: The repository hasn't changed since the 24th, and there are no private details in the files. Before I commit, I'll check that the conversation doc is complete up to now.
+- 20:03: The conversation doc stops just before my last reply to you, so I'll add that reply and your go-ahead to push. That way what goes up is complete.
+
+</details>
+
+*The work stopped there and carried on the next morning, 29 December.*
+
+<details><summary>5 short notes while working</summary>
+
+- 10:50: Nothing has changed since I stopped, so I can carry on. Now I'll bring the docs up to date, copying from the session log so the wording is exact.
+- 10:50: The docs are complete, the links work and both games start cleanly. Now the commits, split into three so the history stays readable.
+- 10:51: All three commits are in, under the right name, with nothing left behind. Pushing now.
+- 10:51: GitHub has the same commit. To be sure it really arrived, I'll download a fresh copy from the public page, compare every file, and start the game from that copy.
+- 10:52: That was only GitHub's hourly limit on anonymous questions, so nothing is wrong with the upload. Now the pages themselves.
+
+</details>
+
+**Claude, 10:54**
+
+Version 5 is on GitHub: **[github.com/SioyDRACO/Santa](https://github.com/SioyDRACO/Santa)**
+
+To check that it arrived, I downloaded a fresh copy from the public page. All 1,005 files match your PC, and the game starts from that copy without errors.
+
+- **[The page itself](https://github.com/SioyDRACO/Santa):** shows version 5 with pictures and explains how to play.
+- **[Decisions](https://github.com/SioyDRACO/Santa/blob/main/docs/DECISIONS.md):** what your testers said, what I changed because of it, and what I left out.
+- **[Conversation](https://github.com/SioyDRACO/Santa/blob/main/docs/CONVERSATION.md):** everything up to you asking me to push. Anyone can read it, because the repository is public.
+
+GitHub also lists **Claude as a second contributor**, because my commits credit me. If you don't want that, tell me and I'll leave the credit off new commits.
+
+**Next: let your testers play**
+
+Nobody has played version 5 on this PC yet, only my bots. As before, don't explain anything, and watch whether they laugh or start again on their own.
+
+- **On this PC:** double-click `Play Bad Day to be Santa.cmd` in the project folder. The game notes how each try went, so I can see where people got stuck.
+- **On another PC:** they can download the project from the GitHub page, but they need Godot 4.8 in their Downloads folder. The notes stay on that PC, so you'd have to tell me what happened.
+
+*Choices offered: How did version 5 go when your testers played it?*
+
+- *They laughed:* I build on it: more traps, more houses and new streets.
+- *Good in parts:* You tell me where they drifted off, and I fix only that.
+- *It fell flat:* I drop it and build a rough wobbling tower of presents instead.
+
+**SioyDRACO, 11:11**
+
+> First commit and push everything
+
+The record stops here, on 29 December.

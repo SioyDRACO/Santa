@@ -1,13 +1,14 @@
 # Decisions
 
-What was chosen for *Bad Day to be Santa*, who chose it and why, and what was turned down, from 24 to 28 December 2026. The full record is in [CONVERSATION.md](CONVERSATION.md).
+What was chosen for *Bad Day to be Santa*, who chose it and why, and what was turned down, from 24 to 29 December 2026. The full record is in [CONVERSATION.md](CONVERSATION.md).
 
 ## Where things stand
 
 - **The game:** the sleepwalkers in full 3D, with five houses, an ending, and shuffled houses after that. This is version 5, and it's what starts when you open the project.
 - **Where it came from:** people played the rough test. They liked the scream, Santa getting hit, saving the kids and the chase, but not "the execution and finishing".
 - **What they complained about:** it looked made by AI, they didn't get what to do, it was too hard, it got repetitive, and it was awkward to control. Version 5 is the answer to those five.
-- **What's next:** the same testers play version 5, again with no explanation. So far only bots have played it.
+- **First play:** on 29 December someone played houses 1 to 4 and finished each on the first go. The game's own notes show three hits, one scream at the window and not one kid saved, so the jokes hardly came up.
+- **What's next:** deciding what to do with version 5, from how it felt to play.
 - **Still here:** version 4, the street and Mia's house from the side. Nothing in it has changed.
 - **On hold until the play holds up:** new areas, more traps and gifts.
 
@@ -49,10 +50,10 @@ Mostly in SioyDRACO's own words:
 | 18:34 | Fix the play before the models | SioyDRACO | Worried that nobody would want to start again | Stands |
 | 18:42 | See two more ideas before trying the wobbling tower | SioyDRACO | Picked from three next steps | Done |
 | 18:49 | Try full 3D | SioyDRACO | It could be "more fun and interactive" | In the test. Claude doubted it at first, then changed its mind |
-| 19:00 | Test the sleepwalkers in 3D: one living room, two kids, four traps, no new models | SioyDRACO | Picked from four possible tests | Built, waiting for players |
+| 19:00 | Test the sleepwalkers in 3D: one living room, two kids, four traps, no new models | SioyDRACO | Picked from four possible tests | Done. People played it, and it became version 5 |
 | 19:52 | Keep the project and this record on GitHub | SioyDRACO | To save the progress so far | Done |
-| 28 Dec, 15:26 | Keep the sleepwalkers and fix what the testers named | SioyDRACO | They liked some of it: "Yes, only partly" | Done in version 5, waiting for players |
-| 28 Dec, 15:28 | Improve the scream, the hits, the saves and the chase "a lot" | SioyDRACO | Testers liked all four, but not how they were finished | Done in version 5, waiting for players |
+| 28 Dec, 15:26 | Keep the sleepwalkers and fix what the testers named | SioyDRACO | They liked some of it: "Yes, only partly" | Done in version 5 |
+| 28 Dec, 15:28 | Improve the scream, the hits, the saves and the chase "a lot" | SioyDRACO | Testers liked all four, but not how they were finished | Done in version 5 |
 | 28 Dec, 15:40 | No downloaded artwork. Claude makes every model | SioyDRACO | "I have seen you amke really good models and enviorment you can do it" | Stands |
 | 28 Dec | Everything is a painted wooden toy in a dolls' house | Claude's choice | Simple, turned shapes with brushwork and worn edges are something code can make well, and one material makes everything belong together | Shown to SioyDRACO, not answered yet |
 | 28 Dec | Two buttons: one to take and put down, one to dive | Claude's choice | The controls were awkward | In version 5. It means throwing snowballs, matching presents to kids and switching traps off are only in version 4 |
@@ -71,7 +72,7 @@ Mostly in SioyDRACO's own words:
 | [3](pictures/3-snow-capped-menus.jpg), 16:06 | A wider house, marked traps, new characters, snow-capped menus and stars | "probably the worst UI I have ever seen" |
 | [4](pictures/4-fireside.jpg), 18:03 | Fireside menus, presents placed by hand, the hat thief, real materials, a night street | "a lot of models still need work" |
 | [3D test](pictures/10-sleepwalker-test.jpg), 19:50 | Sleepwalking kids in one 3D living room | "Visually pretty quikly people pointed out that it is AI generated" |
-| [5](pictures/14-moments.jpg), 28 Dec | Wooden toys, [five houses](pictures/13-five-houses.jpg), two buttons, clothes for lives, a dance with Grandma | Nobody has played it yet |
+| [5](pictures/14-moments.jpg), 28 Dec | Wooden toys, [five houses](pictures/13-five-houses.jpg), two buttons, clothes for lives, a dance with Grandma | Not said yet. Houses 1 to 4 were played on 29 December |
 
 This repository starts with version 4 and the 3D test. The code for versions 1 to 3 was replaced along the way, so only the pictures are left. The 3D test's code was replaced by version 5, and it's still in the history, in commit `2fce67b`.
 
