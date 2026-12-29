@@ -1,14 +1,15 @@
 # Decisions
 
-What was chosen for *Bad Day to be Santa*, who chose it and why, and what was turned down. It all happened on 24 December 2026. The full record is in [CONVERSATION.md](CONVERSATION.md).
+What was chosen for *Bad Day to be Santa*, who chose it and why, and what was turned down, from 24 to 28 December 2026. The full record is in [CONVERSATION.md](CONVERSATION.md).
 
 ## Where things stand
 
-- **The game:** one snowy street and one finished house, playable from the menu to both endings. This is version 4.
-- **The worry:** it plays like a short obstacle run with chores added. The play gets fixed before the models do.
-- **On trial now:** the sleepwalkers, a separate rough test in one 3D living room. Only bots have played it so far.
-- **How it's judged:** SioyDRACO and three testers play it with no explanation. If nobody laughs or starts again on their own, the idea is dropped, and the wobbling tower of presents is next in line.
-- **On hold until then:** more houses, random layouts, new areas and better models.
+- **The game:** the sleepwalkers in full 3D, with five houses, an ending, and shuffled houses after that. This is version 5, and it's what starts when you open the project.
+- **Where it came from:** people played the rough test. They liked the scream, Santa getting hit, saving the kids and the chase, but not "the execution and finishing".
+- **What they complained about:** it looked made by AI, they didn't get what to do, it was too hard, it got repetitive, and it was awkward to control. Version 5 is the answer to those five.
+- **What's next:** the same testers play version 5, again with no explanation. So far only bots have played it.
+- **Still here:** version 4, the street and Mia's house from the side. Nothing in it has changed.
+- **On hold until the play holds up:** new areas, more traps and gifts.
 
 ## What the game has to be
 
@@ -50,6 +51,16 @@ Mostly in SioyDRACO's own words:
 | 18:49 | Try full 3D | SioyDRACO | It could be "more fun and interactive" | In the test. Claude doubted it at first, then changed its mind |
 | 19:00 | Test the sleepwalkers in 3D: one living room, two kids, four traps, no new models | SioyDRACO | Picked from four possible tests | Built, waiting for players |
 | 19:52 | Keep the project and this record on GitHub | SioyDRACO | To save the progress so far | Done |
+| 28 Dec, 15:26 | Keep the sleepwalkers and fix what the testers named | SioyDRACO | They liked some of it: "Yes, only partly" | Done in version 5, waiting for players |
+| 28 Dec, 15:28 | Improve the scream, the hits, the saves and the chase "a lot" | SioyDRACO | Testers liked all four, but not how they were finished | Done in version 5, waiting for players |
+| 28 Dec, 15:40 | No downloaded artwork. Claude makes every model | SioyDRACO | "I have seen you amke really good models and enviorment you can do it" | Stands |
+| 28 Dec | Everything is a painted wooden toy in a dolls' house | Claude's choice | Simple, turned shapes with brushwork and worn edges are something code can make well, and one material makes everything belong together | Shown to SioyDRACO, not answered yet |
+| 28 Dec | Two buttons: one to take and put down, one to dive | Claude's choice | The controls were awkward | In version 5. It means throwing snowballs, matching presents to kids and switching traps off are only in version 4 |
+| 28 Dec | Show the goal and leave out the rules | Claude's choice | Testers didn't get what to do. Now golden shapes show where presents go, dots show where a kid is heading, and a single key appears when it's useful | In version 5 |
+| 28 Dec | A hug costs Santa his hat, then his coat, before he's caught | Claude's choice | It was too hard, and one mistake cost too much | In version 5. Being caught means the same house again, a little easier |
+| 28 Dec | Something new in every house | Claude's choice | It got repetitive | In version 5: a mousetrap, a boxing glove and teddy, a train and marbles, a power cut, and Grandma |
+| 28 Dec | No menu. The title is the first house, and the pause sign hangs in front of the camera | Claude's choice | Fewer things between starting the game and playing it | In version 5. The fireside menu is only in version 4 |
+| 28 Dec, 20:03 | Save version 5 to GitHub | SioyDRACO | Picked from three next steps | Done |
 
 ## The versions
 
@@ -59,9 +70,12 @@ Mostly in SioyDRACO's own words:
 | [2](pictures/2-harder-and-funnier.jpg), 14:40 | Five more traps, a shorter escape, the newspaper, warmer rooms | "Now its too hard the traps are barely recognizable" |
 | [3](pictures/3-snow-capped-menus.jpg), 16:06 | A wider house, marked traps, new characters, snow-capped menus and stars | "probably the worst UI I have ever seen" |
 | [4](pictures/4-fireside.jpg), 18:03 | Fireside menus, presents placed by hand, the hat thief, real materials, a night street | "a lot of models still need work" |
-| [3D test](pictures/10-sleepwalker-test.jpg), 19:50 | Sleepwalking kids in one 3D living room | Nobody has played it yet |
+| [3D test](pictures/10-sleepwalker-test.jpg), 19:50 | Sleepwalking kids in one 3D living room | "Visually pretty quikly people pointed out that it is AI generated" |
+| [5](pictures/14-moments.jpg), 28 Dec | Wooden toys, [five houses](pictures/13-five-houses.jpg), two buttons, clothes for lives, a dance with Grandma | Nobody has played it yet |
 
-This repository starts with version 4 and the 3D test. The code for versions 1 to 3 was replaced along the way, so only the pictures are left.
+This repository starts with version 4 and the 3D test. The code for versions 1 to 3 was replaced along the way, so only the pictures are left. The 3D test's code was replaced by version 5, and it's still in the history, in commit `2fce67b`.
+
+![Before and after: the same room, Santa and Mia](pictures/11-new-look.jpg)
 
 ## Turned down or set aside
 
@@ -75,6 +89,7 @@ This repository starts with version 4 and the 3D test. The code for versions 1 t
 | Hide in the crowd | Act like a robot so the hunter doesn't spot you | Turned down |
 | [Wobbling tower](pictures/6-idea-wobbling-tower.jpg) | Carry as many presents as you dare | Set aside. Next in line if the sleepwalkers fail |
 | [Big belly, big laugh](pictures/8-idea-big-belly.jpg) | Cookies inflate Santa, and laughing fires him across the room | Set aside |
+| Kay Lousberg's free model packs | Real artwork by one artist, free to use and sell | Turned down. Claude makes the models |
 | Storybook menus | Pages of an old picture book | The fireside won |
 | Quiet menus | Soft lettering and no props | The fireside won |
 | *Ho Ho Oh No!* and *Bonk the Halls* | Claude's names for the game | The first was taken, and SioyDRACO's name replaced the second |
@@ -83,9 +98,9 @@ This repository starts with version 4 and the 3D test. The code for versions 1 t
 
 The whole plan is in [part 3 of the conversation](CONVERSATION.md#3-the-santa-idea-and-the-plan). If the play holds up, these come next:
 
-- **Runs:** five stages of three houses, with random rooms, kids and traps. Each stage keeps the same difficulty.
+- **Runs:** five stages of three houses, with random rooms, kids and traps. Each stage keeps the same difficulty. Version 5 has a small start on this: after the fifth house it shuffles the wallpaper, the kids and the layout.
 - **Areas:** snowy village, city flats, beach bungalows, treehouses and a mountain lodge.
-- **Traps:** ten more from the first list of 18: dart soldiers, giant fan, trampoline, ball cannon, skateboard, pillow cannon, swinging anchor, net, tinsel snare and wind-up nutcracker.
+- **Traps:** ten more from the first list of 18: dart soldiers, giant fan, trampoline, ball cannon, skateboard, pillow cannon, swinging anchor, net, tinsel snare and wind-up nutcracker. The toaster from the 3D test isn't in version 5 either.
 - **Gifts:** pick one of three after each house.
 - **The ending:** one girl in earmuffs missed the spell. The kids only wanted to catch Santa to give him a present.
 - **Extras:** outfits, a photo album, saving, and a house code for playing the same run as a friend.
@@ -99,11 +114,21 @@ Claude settled these by suggestion or by guessing. SioyDRACO hasn't said yes or 
 3. Santa has several cookies (lives) in the street game, instead of being caught on the first hit.
 4. The escape has a time limit.
 5. The game is solo and offline. Playing together online would be a separate project later.
-6. In the 3D test, the camera looks down from above and moves by itself, and being caught sends you back to night 1.
+6. In 3D, the camera looks down from above and moves by itself.
+7. The wooden toy look, and everything else marked "Claude's choice" on 28 December above.
+8. Version 5 is the game that starts now. The street, the snowman and the fireside menu wait in version 4 until there's a reason to bring them back.
+9. The first start fills the whole screen.
 
 ## Known weak spots
 
-From the [review at 18:13](CONVERSATION.md#8-an-honest-review), kept for when it's the models' turn:
+**Version 5:**
+
+- **Not known yet:** whether people laugh, and whether it still looks made by AI to them. Bots can't tell.
+- **Sounds:** Claude makes them with code and can only measure them, not hear them.
+- **Other computers:** it runs at 60 pictures a second in full HD on the PC it was made on, and it lowers the sharpness by itself if a PC is slower. It hasn't been tried on another one.
+- **Starting it:** it still needs Godot. A normal program that testers can just open needs Godot's export files first, a 1.35 GB download.
+
+**Version 4**, from the [review at 18:13](CONVERSATION.md#8-an-honest-review):
 
 - **Too simple:** the deer, sleigh, train, car and nutcracker.
 - **Badly placed:** almost all the furniture lines the back wall, the kitchen table has no chairs, the car has no road, and nothing ties the deer to the sleigh.
@@ -115,6 +140,6 @@ From the [review at 18:13](CONVERSATION.md#8-an-honest-review), kept for when it
 
 1. **One piece at a time.** Build it, play it, write notes, fix it. Then move on.
 2. **Testers get no explanation.** If it needs one, the game is the problem.
-3. **Play first, then models.**
+3. **Play first, then models.** The exception was 28 December, when testers named the look first.
 4. **Bots only check** that the game can be finished and how hard it is. They can't tell whether it's fun.
-5. **Downloads need a yes** from SioyDRACO first.
+5. **Downloads need a yes** from SioyDRACO first, and the artwork is made here.

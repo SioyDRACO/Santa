@@ -1,6 +1,6 @@
 # Our conversation, start to finish
 
-Everything SioyDRACO wrote and everything Claude replied while making *Bad Day to be Santa*, on 24 December 2026. It is word for word and in order, typos included.
+Everything SioyDRACO wrote and everything Claude replied while making *Bad Day to be Santa*, on 24 and 28 December 2026. It is word for word and in order, typos included.
 
 - **Times** are from the PC the game was made on.
 - **Folded away:** the short notes Claude wrote while working. Click one to open it.
@@ -21,6 +21,7 @@ For just the choices and the reasons behind them, read [DECISIONS.md](DECISIONS.
 9. [Three ways to fix the play](#9-three-ways-to-fix-the-play)
 10. [The sleepwalker test](#10-the-sleepwalker-test)
 11. [Saving everything](#11-saving-everything)
+12. [What the players said, and a world made of wood](#12-what-the-players-said-and-a-world-made-of-wood)
 
 ## 1. The alien museum game
 
@@ -1061,4 +1062,317 @@ Don't explain anything. Watch for two things: do they laugh, and do they start a
 
 > First commit our progrees and Docs of our whole convo and choices to git on my SioyDRACO agit account
 
-The record stops here, when it was saved to GitHub.
+<details><summary>11 short notes while working</summary>
+
+- 19:53: Your SioyDRACO sign-in is already saved in Git on this PC, so I'll use that and not your work account. Next I'm checking what's on that account and pulling our conversation out of the session log.
+- 19:55: Found it: quick answers I gave you mid-task are stored separately in the log. I'll collect all of those too, so the record is complete.
+- 19:55: Got all four. The log also holds pictures I took of the earlier versions, which were overwritten on disk since. I'll see if I can recover one of each, so the docs show how the game changed.
+- 19:55: Earlier versions are recoverable. I'll look at the candidates and choose one picture for each.
+- 19:56: I can recover all of them, even the first museum game. Now I'm building the picture set and writing the full conversation file from the log.
+- 19:57: Every version is there. I'll fix three picture captions, then read through the conversation file properly before writing the decisions.
+- 19:58: The conversation file reads well, including your question about the camera and my real answer to it. Now the decisions file, the README links and the Git settings.
+- 19:59: The docs are done and every link in them works. Next: set up the repository, then scan every file that would be uploaded, including inside the models and pictures, for private details.
+- 19:59: Clean: 735 files, 67 MB, nothing private and nothing near GitHub's 100 MB file limit. I'm saving it as three commits: the game, the 3D test and the docs.
+- 19:59: Committed under your SioyDRACO name, and nothing was left behind. While I test a fresh copy to prove the upload would really run, I'll look at creating the repository on GitHub.
+- 20:00: A fresh copy opens in Godot with no errors, and every check passes in it. The only step left is the one I can't do for you.
+
+</details>
+
+**Claude, 20:01**
+
+Everything is committed on this PC, but **it isn't on GitHub yet**. Your SioyDRACO account has no repository for it, and I can't create one because that needs your sign-in.
+
+**What you need to do**
+
+1. While signed in as SioyDRACO, open [this filled-in GitHub page](https://github.com/new?owner=SioyDRACO&name=Bad-Day-to-be-Santa&visibility=private).
+2. Change nothing and press **Create repository**.
+3. Tell me it's done, and I'll push everything.
+
+I set it to private because the docs contain our whole conversation. You can make it public later.
+
+**What's saved**
+
+- **The game and the 3D sleepwalker test:** I opened a fresh copy in Godot, and it loaded without errors and passed its tests.
+- **[DECISIONS.md](../docs/DECISIONS.md):** every choice, who made it and why, plus the ideas we turned down, what's planned and the known weak spots.
+- **[CONVERSATION.md](../docs/CONVERSATION.md):** all your messages and my replies, word for word, with pictures of each version.
+
+The commits use your SioyDRACO name and GitHub's private email address, not your work account. I found no passwords or personal details in the files.
+
+**What's not in it**
+
+- **Versions 1 to 3:** their code was replaced as we went, so only pictures of them are left.
+- **The museum game:** it's still in its own folder on this PC.
+- **Test screenshots:** I left out about 100 MB of them, because the test scripts can make them again.
+
+When you have a minute, read the "Never confirmed" list in DECISIONS.md. It has six things I assumed without a clear yes from you, such as the game being solo and offline. Tell me if any of them are wrong.
+
+*Choices offered: Have you created the empty repository on GitHub?*
+
+- *Created, push it*
+
+**SioyDRACO, 20:02**
+
+> Created, push it
+
+<details><summary>2 short notes while working</summary>
+
+- 20:02: GitHub says there's no such repository on your account, so I'm finding out why before pushing anything: a different name, a different account, or the wrong sign-in on my side.
+- 20:03: Git is using the right sign-in, so the repository really isn't under that name. You may have created it in my browser pane, so I'm looking at what that page shows now.
+
+</details>
+
+**SioyDRACO, 20:03** (sent while Claude was working)
+
+> make sure its published not just in local
+
+**Claude, 20:03** (quick answer, mid-task)
+
+Will do: I won't call this finished until I've seen the files on GitHub itself. Right now nothing is online yet, because GitHub can't find a repository called Bad-Day-to-be-Santa on your SioyDRACO account. If you did create it, paste me the address of its page, since it may be under your work account or a different name.
+
+**Claude, 20:04**
+
+**It's still only on this PC.** I just checked again, and the repository isn't on your SioyDRACO account. The sign-in saved on this PC is the right one, so once the repository exists I can push.
+
+You don't need to work out what happened to the one you made:
+
+1. In the browser pane next to this chat, sign in to GitHub as **SioyDRACO**. I can't type your password for you.
+2. Tell me when you're in. I'll create the repository, push all three commits, then open the page on GitHub to check that the files are there.
+
+I'll make it **private**, so it will be online but only you and people you invite can see it. If by "published" you meant anyone should be able to see it, tell me before I push, because the docs include our whole conversation.
+
+*Choices offered: Are you signed in as SioyDRACO in the browser pane?*
+
+- *Signed in, go ahead*
+- *I created it myself*
+
+**SioyDRACO, 20:05**
+
+> https://github.com/SioyDRACO/Santa.git  
+>
+> Created myself
+
+<details><summary>2 short notes while working</summary>
+
+- 20:06: It's up, and GitHub has exactly the same commit as this PC. As you asked, I'm now checking it on GitHub itself: every file against yours, and how the pages look.
+- 20:07: All 735 files match. One last look at whether the pictures and tables actually show up in the docs on GitHub.
+
+</details>
+
+**Claude, 20:07**
+
+It's published: **[github.com/SioyDRACO/Santa](https://github.com/SioyDRACO/Santa)**
+
+I checked it on GitHub itself. All 735 files are there and match your PC, and the pictures and tables in the docs show up properly.
+
+- **[Decisions](https://github.com/SioyDRACO/Santa/blob/main/docs/DECISIONS.md):** every choice, who made it and why, plus the ideas we turned down and what's still planned.
+- **[Conversation](https://github.com/SioyDRACO/Santa/blob/main/docs/CONVERSATION.md):** all your messages and my replies up to your request to save this, with pictures of each version.
+- **The game and the 3D sleepwalker test:** anyone who downloads them can open them in Godot 4.8.
+
+**The repository is public**, so anyone can read our conversation and download the game. I found no passwords or personal details in it. To hide it, open the repository's **Settings**, scroll to the bottom and choose **Change visibility**.
+
+The project folder is now linked to GitHub, so just ask when you want new work saved there.
+
+Next is the sleepwalker test. Play it with your testers without explaining anything, then tell me what they did. That decides what we build next.
+
+## 12. What the players said, and a world made of wood
+
+*28 December 2026, four days later.*
+
+**SioyDRACO, 15:23**
+
+> Look for updates done in the game in git
+
+**Claude, 15:24**
+
+**There are no updates since 24 December.** The last thing on GitHub is what I pushed for you that evening at 20:06, and the copy on this PC is identical to it.
+
+These three commits are the [whole history](https://github.com/SioyDRACO/Santa/commits/main) so far, all from 24 December:
+
+1. **The main game:** the snowy street and Mia's house, with the fireside menu, presents you place by hand, ten traps and the hat-stealing snowman.
+2. **The sleepwalker test:** the 3D living room with Mia, Leo and four traps.
+3. **The docs:** our conversation, the decisions and the README.
+
+I also checked for work that might be sitting somewhere else:
+- **On GitHub:** there are no other branches, pull requests or issues, and no other public repositories on your account. I can't see private ones from here.
+- **On this PC:** nothing in the project folder has changed since the push. I found no second copy of the game in your Godot projects, Desktop, Documents or Downloads folders.
+
+If you or someone else did change the game, that work is probably still on the computer where it was made. It only shows up on GitHub once it's committed and pushed from there.
+
+*Choices offered: Were you expecting updates from somewhere else?*
+
+- *Yes, another PC:* I give you the steps to push them from there, then bring them in here.
+- *Yes, from someone else:* I explain how they can send their changes to your repository.
+- *No, make new ones:* You tell me what happened when people played, and I update the game from that.
+
+**SioyDRACO, 15:25** (pressed a button)
+
+> No, make new ones  
+> You tell me what happened when people played, and I update the game from that
+
+<details><summary>1 short note while working</summary>
+
+- 15:26: The logs can't tell us: the last runs were at 20:00 on 24 December, and those were my own tests. If people played, it wasn't on this PC, so I need to hear it from you.
+
+</details>
+
+**Claude asked, 15:26**
+
+> The game's log on this PC shows only my own tests since I finished the sleepwalker test (the 3D living room). Has anyone played it yet? Pick one, or type what happened under Other.
+
+- Not yet: I make it easy to try: it starts with a double-click, the first night is gentler, known flaws are fixed, and the game writes down how each try went so I can tell you.
+- Yes, it went well: Someone laughed or started again on their own. I keep the idea and build on it: more to discover in the room and more ways for things to go wrong.
+- **Yes, only partly**: They liked some of it. I fix the part where they lost interest and add nothing else. Please type where that was.
+- Yes, it fell flat: Nobody laughed or played again. I drop it, as we agreed, and build a rough version of the wobbling tower of presents.
+
+**SioyDRACO answered:** Yes, only partly
+
+**Claude asked, 15:28**
+
+> Where did they lose interest in the sleepwalker test? Pick all that fit, or type it under Other.
+
+- **Didn't get what to do**: The start was confusing. I make the goal clear by showing it, not by adding text to read.
+- **Too hard**: They got caught too often. I make it easier, and one mistake costs less.
+- **Got repetitive**: Fun at first, then more of the same. I make each night in that room feel different.
+- **Awkward to control**: Walking, diving, throwing or the camera got in the way. I fix how it handles.
+
+**SioyDRACO answered:** Visually pretty quikly people pointed out that it is AI generated, Didn't get what to do, Too hard, Got repetitive, Awkward to control
+
+> What did they enjoy, so I leave it alone? Pick all that fit.
+
+- **Santa's big scream**: Holding it in, then running to the window to let it out.
+- **Santa getting hit**: The boxing glove, the toaster, the train and the marbles.
+- **Saving the kids**: Getting in their way or diving in at the last second.
+- **The chase**: The kids waking up and running after him.
+
+**SioyDRACO answered:** They like all the above but they need to be improved a lot they didn't like the execution and finishing, Santa's big scream, Santa getting hit, Saving the kids, The chase
+
+<details><summary>5 short notes while working</summary>
+
+- 15:30: Two strong leads, both by artists with one consistent hand-made style. I'll look at the actual pictures instead of trusting descriptions.
+- 15:31: The licences are right: free, and you may sell a game that uses them. Next, what they actually look like, starting with the Christmas pack, because it has to pass the test my models keep failing.
+- 15:32: The pack has a tree, a train on real tracks, presents and an armchair that all clearly belong together. I'll look at it full size, along with its furniture, characters and animations.
+- 15:32: Every licence checks out (free, commercial use allowed), but no pack includes a Santa or children. Here are the actual models side by side, so I can judge whether they'd pass the test mine failed.
+- 15:35: The artist's other packs cover the rest: a kitchen, springs, hazard signs, and over 100 moves animated by hand. I'll put the Christmas pack on your screen so you can judge it yourself.
+
+</details>
+
+**Claude asked, 15:40**
+
+> Your testers were right: I built every model with code. The best cure I found is real artwork, Kay Lousberg's free packs (open now in the browser pane). May I download six zip files from kaylousberg.itch.io, 74 MB in total? They are the free versions of Holiday Bits (12 MB), Furniture Bits (3.6 MB), Restaurant Bits (10 MB), Platformer Pack (22 MB), Adventurers (12 MB) and Character Animations (14 MB). The licence is CC0, so you can sell a game that uses them.
+
+- Yes, use the packs (Recommended): I rebuild the room with them, so everything looks like one person made it. They have no Santa or kids, so I dress the artist's characters as them and use the hand-made moves.
+- No, restyle my models: No downloads. I strip my models back to plain colours and simple shapes, like a storybook. It hides the problem more than it fixes it.
+- I'll bring an artist: You find or hire someone for the models. Until then I fix only how the game starts, plays and handles.
+
+**SioyDRACO answered:** Fix the models yourself, I have seen you amke really good models and enviorment you can do it
+
+<details><summary>47 short notes while working</summary>
+
+- 15:48: Built on the first try. Now they need their paint: a material with brushwork, rubbed edges and soft shading in the creases, plus a small test stage to photograph them on.
+- 15:50: The shapes already read as real wooden figures. The white blobs are just a maths slip in my material, and the paint is too shiny, more like plastic than wood. Fixing both.
+- 15:55: The furniture is built. Next I'm hanging the wallpaper and setting up the whole room, lit by the fire, to see whether it holds together as one toy world.
+- 16:01: The look holds together now, and Mia and Leo came out really well. Last fixes before I show you: the snow pokes through the floor, and Santa's beard hides his mouth when he yells.
+- 16:02: Found it: every painted patch had a tiny hole in its middle (cheeks, buttons, teeth, mouth), because one ring of faces was pointing inwards. Easy fix.
+- 16:02: Santa's jaw now drops like a nutcracker's, and all the faces are clean. Putting this next to the old version so you can judge it.
+- 16:11: The whole cast is charming, and Grandma in her curlers already makes me smile. Only the fabric still has light flecks, so let me look at that texture directly.
+- 16:13: The title screen has practically made itself. Next comes the game code. First a quick look at which sound and settings helpers I can reuse.
+- 16:17: Five wallpapers, one per house. Now the game itself. First the foundations: the houses, the room that builds itself from a floor plan, and the figures.
+- 16:21: The figures and the room are written. Next I need the exact train track maths and the outdoor set-up I already photographed, so the traps and street match the models.
+- 16:24: Now the traps, and the wooden shout-words and cotton-wool puffs.
+- 16:25: Now the new wooden sounds, the street outside, and the interface pieces.
+- 16:28: The chimney barely shows above the ridge from the street, so I'll make it taller, since Santa has to jump into it. Now the rules of the night, the camera work and the interface.
+- 16:30: Now the heart of it: the rules of the night, and the camera and scenes.
+- 16:35: My street script shares its name with one in the old game. I'll rename mine so version 4 keeps working, and check the others for clashes.
+- 16:36: It compiles and starts. Before looking at it, a small camera tool: it runs the real game, sets up any moment, and lays the frames out on one sheet so I can judge motion, not just stills.
+- 16:40: Santa's bald head looks brown because shade from his hat is baked into it, and the snow lump hovers above him instead of landing on his head. I'll read the scene code and fix both.
+- 16:41: Now I have the whole picture. I'll fix Santa's head, land the snow on him, cut to the wide shot on the scream so the lettering fits, and give the night sky some stars.
+- 16:42: A typing slip stopped the game from compiling. I'll fix it, and make the film tool refuse to run when the game doesn't compile so that can't waste a run again.
+- 16:50: The bot plays a whole house in a fraction of a second, so I can test hundreds of tries. Now all six houses at three skill levels.
+- 16:52: While that runs, I'll look at the bump and the dance I filmed earlier.
+- 16:53: The bump film shows Santa stepping on the trap by mistake, so I'll restage that one. Checking the bot results first.
+- 16:53: The bots stumbled over the teddy bear, which has no golden shape under the tree. I'll fix that in the bot and re-read the rules before tuning anything.
+- 16:53: I have the rules fresh again. I'll teach the bot what to do with the teddy and shorten the run so it finishes in about a minute, while I re-read the camera and scene code.
+- 16:58: That one was the bot squeezing into the gap behind the sack, where a player could get stuck too, so I'll close that gap. Now the outdoor light code.
+- 17:06: Clear answer: the firelight's soft shadow (5 ms) and the edge smoothing (4.5 ms) cost the most, not the models themselves. I'll try cheaper versions of each and compare how they look.
+- 17:08: The game itself needs only about 550 MB, so memory isn't the whole answer. I'll rerun the test while logging the graphics card, to see whether something else was competing for it.
+- 17:10: Together those settings take it from 41 to 67 frames a second. Now to see whether the picture suffers.
+- 17:12: Both drivers show it, so I need to see where the time goes. I'll watch the game's memory and the other programs' use of the graphics card while it switches.
+- 17:17: I'll give every house its own walls, roof, lights and lawn decoration, put daylight outside on Christmas morning, and fix the lettering and the lamp.
+- 17:20: There's no paint called "steel" in my palette, so the door wasn't exported and those are the old pictures. One-word fix.
+- 17:24: The mousetrap deserves a better sound: a sharp crack, a wooden clack and a little spring twang. I'll make that, and photograph the wooden Santa for the icon.
+- 17:25: The new icon works even at tiny sizes, and you can see the wood grain. The sound just needs a missing number defined.
+- 17:25: Everything's healthy, so on to the last step: write it all up and save it to GitHub. First I'll see how the conversation file was made on the 24th, so the new part matches.
+- 17:26: Good thing I checked: my new bot overwrote the street game's own `tests/bot.gd`. I'll restore the original from Git and give mine its own name, then remove the old sleepwalker files.
+- 17:27: Both games work, and the restored bot passes too. Now I'll put together the pictures and extend the conversation record from the session log.
+- 17:28: The record reads well and covers everything you decided today. Next I'll take the final pictures for the docs, and look up the exact controls so the README is right.
+- 17:28: No play log exists yet, which is right, because only real players write to it. Let me look at the pictures.
+- 17:29: The pictures came out well. Next is the README, the decisions file and a double-click starter. I'll check the house data first so the text matches the game.
+- 17:29: Before I write the rules down, I'll check two of them in the code: what a hug costs, and which of the four actions you picked on the 24th are still in.
+- 17:29: That confirms something I need to tell you plainly: snowballs, matching presents to kids and switching traps off aren't in this version. I'll record that too. Writing the docs now.
+- 17:30: The hug rule is a bit different from how I'd written it, so I'll correct the README, then update the decisions file.
+- 17:30: Now the conversation file. Then I'll copy the project to a clean folder and start it from there, the way someone downloading it would.
+- 17:31: All links work, and nothing private is in the docs. Now the real test: the starter in a clean copy, from first import to a running game.
+- 17:31: That was only how I called it from this shell; the starter itself hasn't run yet. PowerShell handles the spaces in the name properly.
+- 17:32: The starter works from nothing: 18 seconds for the first import, then the game opens, with no errors. One last recheck of the renamed tests: real keys, plus a full evening from title to ending.
+- 17:34: Everything passes: real keys, mouse and gamepad, a full evening through the ending, the bots, and the earlier game. I'll update my own notes and check that no stray files are left.
+
+</details>
+
+![Before and after: the same room, Santa and Mia](pictures/11-new-look.jpg)
+
+**Claude, 17:34**
+
+Version 5 is ready to play. **Only bots have played it so far, so I can't tell you if it's funny.**
+
+Double-click `Play Bad Day to be Santa.cmd` in the project folder, or run this:
+
+```powershell
+& "C:\Godot-Projects\Bad Day to be Santa\Play Bad Day to be Santa.cmd"
+```
+
+**What your testers said, and what changed**
+
+- **Looks AI generated:** I remade every model myself as painted wooden toys in a dolls' house. Santa is now a nutcracker.
+- **Didn't get what to do:** golden shapes show where the presents go, and dots show where each kid is heading. There's no menu, so the title screen is the first house.
+- **Too hard:** Santa loses his hat, then his coat, before he's caught. Then he only repeats that house, a little easier. My beginner bot finishes every house within three tries.
+- **Repetitive:** each of the five houses adds something: a giant mousetrap, a boxing glove, a toy train, a power cut, and a Grandma who wants to dance. After that, the houses keep coming, shuffled.
+- **Awkward controls:** walk, plus two buttons. E picks up and puts down, and Space dives. Mouse and gamepad work too.
+- **The four parts they liked:** the scream, the hits, the saves and the chase are all redone. For example, Santa turns red holding the scream in, then blows his own hat off at the window.
+
+**What I took out**
+
+You picked four actions on 24 December, and three of them aren't in this version: throwing snowballs, matching presents to kids, and switching traps off. I cut them to keep the controls simple. If you miss one, tell me which and I'll work it back in.
+
+**What I don't know**
+
+- Whether it still looks AI made to your testers.
+- How it sounds. I can measure the sounds but not hear them.
+- How it runs on other computers. On this one it holds 60 frames per second in full HD.
+
+**When your testers play**
+
+Don't explain anything, same as last time. The game now notes how each try went in a small text file on the PC it's played on. If they play on this one, I can see where they got stuck.
+
+**Saving and sharing**
+
+- **GitHub:** your page is public, so pushing would also publish the new part of our conversation.
+- **Other computers:** testers there would need Godot 4.8 installed, unless I build a normal program. For that I'd download `Godot_v4.8-stable_export_templates.tpz` (1.35 GB) from Godot's official GitHub page.
+
+The [README](../README.md) and [decisions](../docs/DECISIONS.md) are up to date. The earlier street game is unchanged and opens from [main.tscn](../scenes/main.tscn).
+
+![Moments from version 5](pictures/14-moments.jpg)
+
+![The five houses](pictures/13-five-houses.jpg)
+
+*Choices offered: What should I do with version 5 next?*
+
+- *Push to GitHub:* I save it to your public repository and check that it arrived.
+- *Build an .exe:* I download Godot's 1.35 GB export files, so testers need nothing installed.
+- *Change things first:* You play it and tell me what's off. Nothing gets uploaded yet.
+
+**SioyDRACO, 20:03** (pressed a button)
+
+> Push to GitHub  
+> I save it to your public repository and check that it arrived
+
+The record stops here, on 28 December, just before version 5 was saved to GitHub.
