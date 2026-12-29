@@ -24,8 +24,11 @@ func _ready() -> void:
 	env.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
 	env.ambient_light_color = Color("b8a6b4")
 	env.ambient_light_energy = 0.62
-	env.tonemap_mode = Environment.TONE_MAPPER_ACES
-	env.tonemap_exposure = 1.1
+	env.tonemap_mode = Environment.TONE_MAPPER_AGX
+	env.tonemap_exposure = 1.25
+	env.adjustment_enabled = true
+	env.adjustment_saturation = 1.2
+	env.adjustment_contrast = 1.08
 	env.tonemap_white = 6.0
 	env.ssao_enabled = true
 	env.ssao_radius = 0.3
@@ -39,16 +42,16 @@ func _ready() -> void:
 		l.light_energy = q[2]
 		l.shadow_enabled = q[3]
 		vp.add_child(l)
-	var s := Santa.new()
+	var s := Toy.model("santa")
 	vp.add_child(s)
-	s.lane = 0.0
-	s.grounded = true
-	s.animate(0.0001)
-	s.rotation.y = 0.32
+	s.rotation.y = 0.30
+	var p := Toy.parts(s)
+	(p.Head as Node3D).rotation = Vector3(-0.04, 0.0, 0.05)
+	(p.HatTip as Node3D).rotation.z = -0.12
 	var cam := Camera3D.new()
 	cam.projection = Camera3D.PROJECTION_ORTHOGONAL
-	cam.size = 1.5
-	cam.position = Vector3(0.05, 1.345, 8)
+	cam.size = 1.62
+	cam.position = Vector3(0.03, 1.36, 8)
 	vp.add_child(cam)
 	await _shoot(vp, "res://shots/_face.png")
 	get_tree().quit()
